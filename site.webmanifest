@@ -1,0 +1,12 @@
+{
+  "name": "Pousada Nosso Cantinho",
+  "short_name": "Nosso Cantinho",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "theme_color": "#3E2C23",
+  "background_color": "#F8F4EC",
+  "icons": [
+    { "src": "assets/logo-nc.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

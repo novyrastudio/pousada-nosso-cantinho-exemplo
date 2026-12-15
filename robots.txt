@@ -1,0 +1,6 @@
+# Prévia: a página tem <meta name="robots" content="noindex, nofollow">.
+# Não bloqueamos o rastreio aqui de propósito, para o buscador conseguir ler o noindex.
+User-agent: *
+Allow: /
+
+Sitemap: https://vercel.app/sitemap.xml
